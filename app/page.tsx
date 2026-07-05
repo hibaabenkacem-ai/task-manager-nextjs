@@ -1,8 +1,15 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Features from "@/components/Features";
+import Footer from "@/components/Footer";
+
 export default function Home() {
   return (
-    <main>
-      <h1>Welcome to Task Manager</h1>
-      <p>This is my first Next.js project 🚀</p>
-    </main>
+    <>
+      <Navbar />
+      <Hero />
+      <Features />
+      <Footer />
+    </>
   );
 }
