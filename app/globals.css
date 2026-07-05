@@ -1,26 +1,70 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,.1);
+}
+
+.nav-links button {
+  margin-left: 15px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons button {
+  margin: 10px;
+  padding: 12px 25px;
+  cursor: pointer;
+}
+
+.features {
+  padding: 60px;
+  text-align: center;
+}
+
+.features ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.features li {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+.footer {
+  padding: 30px;
+  text-align: center;
+  background: #222;
+  color: white;
+  margin-top: 50px;
 }
